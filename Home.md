@@ -3,6 +3,8 @@
 Welcome to the BDDI Otium wiki project. This doc help the 2 developers of this project to coordinate there workflow.
 
 # Summary
+## The Project
+### [1. Run the project](https://github.com/team-otium/bddi_otium/wiki/Run-the-project)
 
 ## Pages
 
