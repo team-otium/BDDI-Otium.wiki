@@ -1,6 +1,3 @@
-
-# How to use Page class
-
 ## Methods
 
 ### PAGE_TO_DISPLAY.displayPage('DEVICE_NAME')
