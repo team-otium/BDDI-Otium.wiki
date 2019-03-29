@@ -1,4 +1,4 @@
-# Summary
+## [Home](https://github.com/team-otium/bddi_otium/wiki)
 ## The Project
 ### [1. Run the project](https://github.com/team-otium/bddi_otium/wiki/Run-the-project)
 
