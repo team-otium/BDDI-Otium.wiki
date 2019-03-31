@@ -33,3 +33,5 @@ Run with the following command :
     node server.js
     
 The web site run on http://localhost:1337
+
+But to use it proprely, launch http://localhost:1337 on a desktop device and http://:1337/mobile on a mobile device.
