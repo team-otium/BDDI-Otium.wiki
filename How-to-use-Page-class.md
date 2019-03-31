@@ -12,7 +12,7 @@ Use this method to switch from a page to another
 
 	intro.intro.transitionTo('desktop', intro.connexion) // Switch from intro.intro to intro.connexion page
 
-### COME_BACK_PAGE.comeBackTo('DEVICE_NAME')
+### PAGE_TO_GO.comeBackTo('DEVICE_NAME')
 Use this method to cancel all the navigation and go back to a defined page.
 (Use for example when the other device is disconnected, to go back to main menu)
 
