@@ -5,6 +5,7 @@ Welcome to the BDDI Otium wiki project. This doc help the 2 developers of this p
 # Summary
 ## The Project
 ### [1. Run the project](https://github.com/team-otium/bddi_otium/wiki/Run-the-project)
+### [2. Project's arborescence](https://github.com/team-otium/bddi_otium/wiki/arborescence)
 
 ## Pages
 
